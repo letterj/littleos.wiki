@@ -1,6 +1,6 @@
 ## Set up Playground
 
-
+Worked through Sections 1, 2 and 3.
 
 
 ### Create a VirtualBox instance
