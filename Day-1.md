@@ -3,7 +3,7 @@
 Worked through Sections 1, 2 and 3.
 
 
-### Create a VirtualBox instance
+**Create a VirtualBox instance**
 * 2GB RAM
 * 8GB VirtualDisk
 * littleos shared folder
