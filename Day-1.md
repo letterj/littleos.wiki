@@ -17,15 +17,15 @@ The sum_of_three C function called from loader.s puts 6 in the RAX memory locati
 [Screen Shot](https://github.com/letterj/littleos/blob/master/images/results-day1.png)
 
 **Special Note**
+
 I set up a bi-directional shared directory between my rMPB and the virtualbox vm
 
-Created a directory on the rMBP   
-In VirtualBox for the instance under  Settings-->Shared Folders
-Added entry for the directory "/Users/<user>/<shared directory name>"
-Added Name of the share,  called it "share"
-Selected Automount
-
-Start up the instance
-create a directory 
-add this line to /etc/rc.local
-<mount -t vboxsf -o rw,uid=1000,gid=1000 share /home/<user>/<directory>
+* Created a directory on the rMBP   
+* In VirtualBox for the instance under  Settings-->Shared Folders
+* Added entry for the directory `/Users/<user>/<shared directory name>`
+* Added Name of the share,  called it "share"
+*Selected Automount
+* Start up the instance
+* create a directory 
+* add this line to /etc/rc.local
+* `mount -t vboxsf -o rw,uid=1000,gid=1000 share /home/<user>/<directory`
