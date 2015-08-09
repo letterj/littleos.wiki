@@ -32,5 +32,5 @@ I set up a bi-directional shared directory between my rMPB and the virtualbox in
 * Start up the instance
 * create a directory `/home/<user>/<shared directory name>` 
 * add this line to /etc/rc.local
-  * `mount -t vboxsf -o rw,uid=1000,gid=1000 share /home/<user>/<shared directory name>`
+    `mount -t vboxsf -o rw,uid=1000,gid=1000 share /home/<user>/<shared directory name>`
 * reboot instance
