@@ -18,14 +18,15 @@ The sum_of_three C function called from loader.s puts 6 in the RAX memory locati
 
 **Special Note**
 
-I set up a bi-directional shared directory between my rMPB and the virtualbox vm
+I set up a bi-directional shared directory between my rMPB and the virtualbox instance.  I did this to keep from storing a github private key on the instance.  This way I will do all my git work on the rMBP.
 
-* Created a directory on the rMBP   
+* Created a directory on the rMBP  `/Users/<user>/<shared directory name> 
 * In VirtualBox for the instance under  Settings-->Shared Folders
 * Added entry for the directory `/Users/<user>/<shared directory name>`
-* Added Name of the share,  called it "share"
-*Selected Automount
+* Added Name of the share,  called it `share`
+* Select `Automount`
 * Start up the instance
-* create a directory 
+* create a directory `/home/<user>/<shared directory name>` 
 * add this line to /etc/rc.local
-* `mount -t vboxsf -o rw,uid=1000,gid=1000 share /home/<user>/<directory`
+* `mount -t vboxsf -o rw,uid=1000,gid=1000 share /home/<user>/<shared directory name>`
+* reboot instance
