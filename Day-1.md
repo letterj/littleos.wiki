@@ -16,6 +16,10 @@ Worked through Sections 1, 2 and 3.
 The sum_of_three C function called from loader.s puts 6 in the RAX memory location
 [Screen Shot](https://github.com/letterj/littleos/blob/master/images/results-day1.png)
 
+
+***
+
+
 **Special Note**
 
 I set up a bi-directional shared directory between my rMPB and the virtualbox instance.  I did this to keep from storing a github private key on the instance.  This way I will do all my git work on the rMBP.
@@ -28,5 +32,5 @@ I set up a bi-directional shared directory between my rMPB and the virtualbox in
 * Start up the instance
 * create a directory `/home/<user>/<shared directory name>` 
 * add this line to /etc/rc.local
-* `mount -t vboxsf -o rw,uid=1000,gid=1000 share /home/<user>/<shared directory name>`
+** `mount -t vboxsf -o rw,uid=1000,gid=1000 share /home/<user>/<shared directory name>`
 * reboot instance
